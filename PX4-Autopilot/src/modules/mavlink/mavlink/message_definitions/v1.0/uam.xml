@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<mavlink>
+  <version>3</version>
+  <dialect>0</dialect>
+  <messages>
+    <message id="42000" name="UAM_STATES">
+      <description>Estado del manipulador aéreo (pose del hexacóptero + articulaciones).</description>
+      <field type="uint64_t" name="time_usec" units="us">Timestamp</field>
+      <field type="float" name="posx" units="m">Pos X</field>
+      <field type="float" name="posy" units="m">Pos Y</field>
+      <field type="float" name="posz" units="m">Pos Z </field>
+      <field type="float" name="roll" units="rad">Roll</field>
+      <field type="float" name="pitch" units="rad">Pitch</field>
+      <field type="float" name="yaw" units="rad">Yaw</field>
+      <field type="float" name="linkone" units="rad">Ang 1</field>
+      <field type="float" name="linktwo" units="rad">Ang 2</field>
+    </message>
+  </messages>
+</mavlink>
